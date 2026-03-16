@@ -15,7 +15,8 @@ TOOL_MODULES = {
         "src.tools.technical_indicators_part4"
     ],
     "ping": "src.tools.ping",
-    "openai": "src.tools.openai"
+    "openai": "src.tools.openai",
+    "ict_dealing_range": "src.tools.ict_dealing_range",
 }
 
 # Categories that should have entitlement parameter added
